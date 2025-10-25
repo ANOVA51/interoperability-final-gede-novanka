@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Event CRUD</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Daftar Event Kampus</h1>
+
+  <section class="form-section">
+    <h2>Tambah Event Baru</h2>
+    <form id="eventForm">
+      <input type="text" id="title" placeholder="Judul Event" required>
+      <input type="date" id="date" required>
+      <input type="text" id="location" placeholder="Lokasi" required>
+      <input type="number" id="quota" placeholder="Kuota Peserta" required>
+      <button type="submit">Tambah Event</button>
+    </form>
+  </section>
+
+  <section>
+    <h2>Daftar Event</h2>
+    <table border="1">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Judul</th>
+          <th>Tanggal</th>
+          <th>Lokasi</th>
+          <th>Kuota</th>
+          <th>Aksi</th>
+        </tr>
+      </thead>
+      <tbody id="eventTableBody"></tbody>
+    </table>
+  </section>
+
+  <hr>
+<h1>Pendaftaran Peserta</h1>
+
+<section class="form-section">
+  <h2>Form Daftar Peserta</h2>
+  <form id="participantForm">
+    <input type="text" id="name" placeholder="Nama Peserta" required>
+    <input type="email" id="email" placeholder="Email Peserta" required>
+    <input type="number" id="event_id" placeholder="ID Event" required>
+    <button type="submit">Daftar</button>
+  </form>
+</section>
+
+<section>
+  <h2>Daftar Peserta</h2>
+  <table border="1">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Nama</th>
+        <th>Email</th>
+        <th>ID Event</th>
+      </tr>
+    </thead>
+    <tbody id="participantTableBody"></tbody>
+  </table>
+</section>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
